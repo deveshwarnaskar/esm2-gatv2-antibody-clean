@@ -77,3 +77,11 @@ Only load pretrained and model checkpoint files from verified, trusted sources: 
 Source: https://github.com/deveshwarnaskar/esm2-gatv2-interface-research/tree/research/v74-validation-only-component-ablation-20261028
 
 Legacy model definition: V68, identical SHA-256 to the V72 locally staged model definition. Original research branches, negative results, PR #5/#6 and holdout remain unchanged. Files from V74 that only summarize experimental history were not copied into this clean application.
+
+
+## Clean-package reproduction verified
+
+On 2026-10-31 the clean model reproduced the original frozen V72 aggregate
+metrics **exactly** on all 128 previously visited development complexes,
+using original trained checkpoints and no optimizer or retraining. Five
+independent unit tests also passed. See docs/VERIFIED_REPRODUCTION.md.
