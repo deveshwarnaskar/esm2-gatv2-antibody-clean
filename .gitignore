@@ -1,0 +1,22 @@
+# Private examples and reference foundation model weights/source
+/assets/
+/data/
+/reports/
+# Non-distribution local scientific files
+*.pt
+!checkpoints/
+!checkpoints/v65_repl_no_graph_seed11.pt
+!checkpoints/v65_repl_no_graph_seed23.pt
+!checkpoints/v68_local_frame_gatv2_seed11.pt
+!checkpoints/v68_local_frame_gatv2_seed23.pt
+*.ckpt
+*.cif
+*.pdb
+*.zip
+*.csv
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

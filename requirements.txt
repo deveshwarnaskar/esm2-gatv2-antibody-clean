@@ -1,0 +1,6 @@
+# Use a verified torch build matching your platform.
+torch
+numpy
+biopython
+pytest
+# ESM and pinned ByProt sources/weights are user-provided as described in README.

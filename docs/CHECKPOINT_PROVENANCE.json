@@ -1,0 +1,31 @@
+{
+  "research_branch": "research/v74-validation-only-component-ablation-20261028",
+  "legacy_model_sha256": "ac43554a74c50884d2ce3544cc55855f00d7c5e03ebad0d67eb098d99624847e",
+  "checkpoints": {
+    "no_graph_11": {
+      "filename": "v65_repl_no_graph_seed11.pt",
+      "sha256": "60ef7c96e52193188ae8602904a565d694e0f8d8fc7fdd77fd7df5594069db19",
+      "bytes": 716249
+    },
+    "no_graph_23": {
+      "filename": "v65_repl_no_graph_seed23.pt",
+      "sha256": "7727aed8ff85e33589cbc3db17af93d2e546986146af57276066db00b86805af",
+      "bytes": 716249
+    },
+    "gatv2_11": {
+      "filename": "v68_local_frame_gatv2_seed11.pt",
+      "sha256": "d99a5bcfae0b4393d491871471f0db4ab72753c88cef51280c9124bc204f5a56",
+      "bytes": 716497
+    },
+    "gatv2_23": {
+      "filename": "v68_local_frame_gatv2_seed23.pt",
+      "sha256": "e47886c8773ab55c8bc165ec2fc772161ed1493f2cbbbb2d07744a428d880997",
+      "bytes": 716497
+    }
+  },
+  "pretrained": {
+    "esm2_t6_8M_UR50D.pt": "46f002a9870c9bdecd0ea887acb1f9a38a6b561e8f8bf8a6990b679b9d31b928",
+    "proteinmpnn_cmlm.ckpt": "2d0829e7a98c88ed709ca9861246aef378a68bcd19c78e65490478145e92e53a"
+  },
+  "local_validation_sha256": "af3e874e30f3a24feffaba7fac5d33366ef3e0e3d34f3ba5152528795cd947b9"
+}
